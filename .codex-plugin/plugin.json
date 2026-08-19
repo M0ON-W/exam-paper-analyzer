@@ -1,0 +1,38 @@
+{
+  "name": "exam-paper-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze exam-paper question banks with traceable evidence, topic statistics, and workbook outputs.",
+  "homepage": "https://github.com/M0ON-W/exam-paper-analyzer",
+  "repository": "https://github.com/M0ON-W/exam-paper-analyzer",
+  "author": {
+    "name": "PENDING USER CONFIRMATION: publisher identity is not verified"
+  },
+  "license": "MIT",
+  "keywords": [
+    "exam-analysis",
+    "question-bank",
+    "evidence",
+    "statistics"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Exam Paper Analyzer",
+    "shortDescription": "Analyze exam papers with traceable evidence.",
+    "longDescription": "A Skills-only Codex plugin for analyzing exam-paper question banks, producing topic statistics, and building evidence-aware workbook outputs. The packaged skill tree is copied from the supplied release ZIP without workflow rewrites.",
+    "developerName": "PENDING USER CONFIRMATION: publisher identity is not verified",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/M0ON-W/exam-paper-analyzer",
+    "privacyPolicyURL": "https://github.com/M0ON-W/exam-paper-analyzer/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/M0ON-W/exam-paper-analyzer/blob/main/TERMS.md",
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.svg",
+    "capabilities": [
+      "Analyze"
+    ],
+    "defaultPrompt": [
+      "Analyze this exam question bank with traceable evidence.",
+      "Summarize topic frequency and importance from these papers.",
+      "Validate the generated exam-analysis workbook."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "score_weights": {"frequency": 35, "points": 40, "forms": 25},
+  "frequency_weights": {"paper_coverage": 0.45, "year_coverage": 0.30, "density_norm": 0.25},
+  "point_weights": {"point_share_norm": 0.55, "average_points_norm": 0.25, "max_points_norm": 0.20},
+  "form_weights": {"form_complexity": 0.50, "type_diversity_norm": 0.20, "advanced_form_share": 0.30},
+  "tier_thresholds": {"核心必掌握": 80, "高优先级": 65, "中优先级": 45, "低频补漏": 0},
+  "question_type_weights": {
+    "single-choice": 0.35, "multiple-choice": 0.35, "fill-in": 0.35,
+    "true-false": 0.35, "short-answer": 0.55, "drawing": 0.65,
+    "calculation": 0.80, "system-analysis": 0.80, "proof": 0.90,
+    "comprehensive": 1.00
+  },
+  "advanced_form_minimum": 0.80,
+  "low_confidence_minimums": {"papers": 3, "years": 3},
+  "trend_settings": {
+    "minimum_observed_years": 3,
+    "slope_threshold": 0.02,
+    "metric_weights": {"question_share": 0.40, "point_share": 0.60}
+  }
+}

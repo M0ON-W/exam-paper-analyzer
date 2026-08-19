@@ -1,0 +1,14 @@
+interface:
+  display_name: Exam Paper Analyzer
+  short_description: Traceable multi-year topic frequency, year-by-year trend/form
+    evolution, point weighting, question-form analysis, and importance ranking.
+  default_prompt: Use $exam-paper-analyzer to build or update a traceable multi-year
+    final-exam question bank with topic frequency, year-by-year trend/form evolution,
+    point weight analysis, question-form analysis, and evidence-based importance ranking.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - CHAT
+  - CODEX
+  allow_implicit_invocation: true

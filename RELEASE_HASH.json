@@ -1,0 +1,16 @@
+{
+  "plugin": "exam-paper-analyzer",
+  "version": "1.0.0",
+  "hash_algorithm": "SHA-256",
+  "hash_scope": "release_tree_sha256 hashes each regular file sorted by POSIX path using relative path + NUL + file bytes + NUL, excluding .git metadata and this RELEASE_HASH.json marker. remote_additive_tree_sha256 uses the same algorithm but also excludes README.md and LICENSE because those two user-created remote files are preserved byte-for-byte. The corresponding remote_preserved_file_sha256 values record those files separately. Set hashes use sorted plugin:tree lines with LF.",
+  "release_set_sha256": "528eac1a39d2a31497de04ad47a0c9c577e9a5221dbfec9a758e90fc7dd038d8",
+  "release_tree_sha256": "3e2765f708022bbb41d095c1f502bc63ccae0213f3fd5778d9bb53f0fb6277f7",
+  "remote_additive_release_set_sha256": "17a654df32c482d536025064448e52b7678c7725b23d36154c813e3681d41553",
+  "remote_additive_tree_sha256": "28832321a6a0f3f87f47d4f335b960c80c73ee4cd4cf3f8bf6d6da5e3b4ae976",
+  "remote_preserved_file_sha256": {
+    "README.md": "9801674a5d616ce53d12f57653a6c65f920f7152",
+    "LICENSE": "5d78ece7a49dfe8ba1d4171473a8c14ab3516e7c"
+  },
+  "source_zip_sha256": "14f3f03cf87d708e51b94811772c39052436a575099715b6997b8e754388f4f2",
+  "source_release_diff": "SOURCE_VS_RELEASE.diff"
+}
