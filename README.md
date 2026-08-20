@@ -74,3 +74,4 @@ It does not perform OCR, solve questions by default, guess missing source facts,
 ```bash
 python3 skills/exam-paper-analyzer/scripts/check_dependencies.py \
   --output /tmp/exam-paper-analyzer-dependencies.json
+this is splendid, but i'm your father
