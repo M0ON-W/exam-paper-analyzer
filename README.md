@@ -9,3 +9,12 @@
 结果保留试卷、题号和页码等来源定位。重要程度依据出现频率、分值权重、跨年持续性和题目难度综合解释，不使用隐藏的固定公式，也不预测未来考试必考内容。
 
 该技能不负责扫描件转录，也不默认解答题目。
+
+## 运行环境
+
+- Python 3.10+
+- `openpyxl>=3.1`
+
+安装：`python -m pip install -r skills/exam-paper-analyzer/requirements.txt`
+
+逐题分析完成后，可运行 `scripts/summarize_exam_bank.py`，从简明的 `Questions` 工作表生成逐卷统计、年度主题表和重要度证据排序。脚本只做汇总，题意理解、考点、难度和趋势解释仍由 agent 完成。

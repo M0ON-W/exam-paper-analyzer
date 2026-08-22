@@ -13,6 +13,27 @@ Use the supplied digitized papers to produce three connected views:
 2. A per-paper summary of question count and score by knowledge point, plus the difficulty distribution.
 3. A cross-year summary ranking knowledge-point importance and describing how each knowledge point changes over time.
 
+## Runtime and helper
+
+Required runtime:
+
+- Python 3.10 or newer.
+- `openpyxl>=3.1`, installable with `python -m pip install -r requirements.txt`.
+
+After the agent has reviewed every question, place the records in an `.xlsx` worksheet named `Questions` with these columns:
+
+`year`, `paper`, `question_id`, `source_locator`, `score`, `primary_topic`, `secondary_topics`, `difficulty`, `difficulty_reason`.
+
+Run:
+
+```text
+python scripts/summarize_exam_bank.py reviewed-questions.xlsx exam-analysis.xlsx
+```
+
+The helper copies the reviewed question rows and builds `Paper Summary`, `Topic Trends`, and `Topic Importance`. It performs only arithmetic aggregation and a transparent evidence ordering; the agent remains responsible for understanding the questions, assigning topics and difficulty, and explaining the observed yearly pattern.
+
+
+
 ## Analyze each question
 
 - Process every independently answerable question or subquestion once.
