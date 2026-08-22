@@ -1,12 +1,11 @@
 interface:
-  display_name: Exam Paper Analyzer
-  short_description: Traceable multi-paper question banks and focused analysis.
-  default_prompt: Use $exam-paper-analyzer to organize these exam papers and produce
-    only the requested evidence-based analysis.
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  display_name: "Exam Paper Analyzer"
+  short_description: "Question difficulty, scores, topics, and yearly trends"
+  default_prompt: "Use $exam-paper-analyzer to analyze each digitized exam question, summarize every paper, and rank knowledge points across years."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
 policy:
   products:
-  - CHAT
-  - CODEX
+  - "CHAT"
+  - "CODEX"
   allow_implicit_invocation: true

@@ -1,7 +1,7 @@
 {
   "name": "exam-paper-analyzer",
   "version": "1.0.0",
-  "description": "Analyze exam-paper question banks with traceable evidence, topic statistics, and workbook outputs.",
+  "description": "Analyze digitized exams by question difficulty, score, topic, and yearly trends.",
   "homepage": "https://github.com/M0ON-W/exam-paper-analyzer",
   "repository": "https://github.com/M0ON-W/exam-paper-analyzer",
   "author": {
@@ -18,7 +18,7 @@
   "interface": {
     "displayName": "Exam Paper Analyzer",
     "shortDescription": "Analyze exam papers with traceable evidence.",
-    "longDescription": "A focused Codex skill for building source-linked exam question banks and producing only the analysis requested by the user.",
+    "longDescription": "Analyze every digitized exam question, summarize each paper, and explain knowledge-point importance and changes across years.",
     "developerName": "PENDING USER CONFIRMATION: publisher identity is not verified",
     "category": "Productivity",
     "websiteURL": "https://github.com/M0ON-W/exam-paper-analyzer",
@@ -30,9 +30,9 @@
       "Analyze"
     ],
     "defaultPrompt": [
-      "Organize these exam papers into the smallest useful traceable question bank.",
-      "Summarize the requested topic trends from source-linked questions.",
-      "Update this existing exam archive without rebuilding unchanged sources."
+      "Analyze the score, knowledge point, and difficulty of every question.",
+      "Summarize each paper by topic score and difficulty.",
+      "Explain knowledge-point importance and year-to-year changes."
     ]
   }
 }
