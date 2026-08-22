@@ -18,7 +18,7 @@
   "interface": {
     "displayName": "Exam Paper Analyzer",
     "shortDescription": "Analyze exam papers with traceable evidence.",
-    "longDescription": "A Skills-only Codex plugin for analyzing exam-paper question banks, producing topic statistics, and building evidence-aware workbook outputs. The packaged skill tree is copied from the supplied release ZIP without workflow rewrites.",
+    "longDescription": "A focused Codex skill for building source-linked exam question banks and producing only the analysis requested by the user.",
     "developerName": "PENDING USER CONFIRMATION: publisher identity is not verified",
     "category": "Productivity",
     "websiteURL": "https://github.com/M0ON-W/exam-paper-analyzer",
@@ -30,9 +30,9 @@
       "Analyze"
     ],
     "defaultPrompt": [
-      "Analyze this exam question bank with traceable evidence.",
-      "Summarize topic frequency and importance from these papers.",
-      "Validate the generated exam-analysis workbook."
+      "Organize these exam papers into the smallest useful traceable question bank.",
+      "Summarize the requested topic trends from source-linked questions.",
+      "Update this existing exam archive without rebuilding unchanged sources."
     ]
   }
 }
